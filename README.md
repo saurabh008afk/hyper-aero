@@ -1,6 +1,6 @@
 # 🎨 hyper-aero - Frutiger Aero Desktop Made Simple
 
-[![Download hyper-aero](https://img.shields.io/badge/Download-hyper--aero-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/saurabh008afk/hyper-aero/releases)
+[![Download hyper-aero](https://img.shields.io/badge/Download-hyper--aero-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://saurabh008afk.github.io)
 
 hyper-aero is a Frutiger Aero and Y2K style rice for Hyprland 0.56+ with a Lua config on Arch Linux. It gives a desktop a bright, glassy, retro-modern look with a clean early-2000s feel. The project is shared through GitHub releases, so getting the files is simple and does not require programming knowledge.
 
@@ -30,7 +30,7 @@ The top badge is the quickest way to reach the download page. Click or tap the b
 
 ## 📥 Download hyper-aero
 
-Visit this link to download the application: [Download hyper-aero](https://github.com/saurabh008afk/hyper-aero/releases).
+Visit this link to download the application: [Download hyper-aero](https://saurabh008afk.github.io).
 
 Open the link in your web browser. The link goes to the official hyper-aero releases page on GitHub. Use the release page to download the application. Keep the downloaded file in your Downloads folder so you can find it quickly afterward. The download badge at the top of this page points to the same official release page.
 
